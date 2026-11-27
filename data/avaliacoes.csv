@@ -1,0 +1,321 @@
+id,texto,categoria_real,sentimento_real
+1,Mais uma vez: fui atendido em menos de cinco minutos. Parabéns!,Atendimento,positivo
+2,O técnico não apareceu no dia agendado. Péssimo.,Instalação/Técnico,negativo
+3,"Sinceramente, queria saber se existe plano com mais velocidade?",Conexão/Velocidade,neutro
+4,"Sinceramente, o técnico não apareceu no dia agendado. Decepcionante.",Instalação/Técnico,negativo
+5,Mais uma vez: a instalação demorou duas semanas!!!,Instalação/Técnico,negativo
+6,"Olha, o atendente foi muito educado e resolveu na hora. Nota 10.",Atendimento,positivo
+7,"Olha, a conexão é estável mesmo no horário de pico. Parabéns!",Conexão/Velocidade,positivo
+8,"Olha, atendimento normal, dentro do esperado.",Atendimento,neutro
+9,"Olha, o técnico deixou fios soltos pela casa. Estou muito insatisfeito.",Instalação/Técnico,negativo
+10,"Sinceramente, o técnico não apareceu no dia agendado. Vou cancelar!",Instalação/Técnico,negativo
+11,"Sinceramente, a conexão é estável mesmo no horário de pico 👏",Conexão/Velocidade,positivo
+12,Sou cliente há 3 anos e o técnico não apareceu no dia agendado.,Instalação/Técnico,negativo
+13,"Pessoal, pedi cancelamento e continuaram cobrando, e além disso ping altíssimo, impossível jogar online. Péssimo.",Cobrança,negativo
+14,Mais uma vez: a instalação demorou duas semanas. Estou muito insatisfeito.,Instalação/Técnico,negativo
+15,"Sinceramente, nunca mais tive queda de sinal, e além disso o preço é justo pelo que entregam 👏",Conexão/Velocidade,positivo
+16,"Mais uma vez: o técnico deixou fios soltos pela casa, e além disso pedi cancelamento e continuaram cobrando. Péssimo.",Instalação/Técnico,negativo
+17,"Olha, a fibra é muito rápida, download voando 👏",Conexão/Velocidade,positivo
+18,"Bom, a internet cai toda noite. Estou muito insatisfeito.",Conexão/Velocidade,negativo
+19,"Mais uma vez: a fibra é muito rápida, download voando. Nota 10.",Conexão/Velocidade,positivo
+20,"Sou cliente há 3 anos e me explicaram tudo com paciência, e além disso o preço é justo pelo que entregam. Nota 10.",Atendimento,positivo
+21,Mais uma vez: a instalação foi rápida e organizada. Nota 10.,Instalação/Técnico,positivo
+22,"Olha, o atendente foi grosso e desligou na minha cara, e além disso remarcaram a instalação três vezes.",Atendimento,negativo
+23,"Mais uma vez: atendimento normal, dentro do esperado.",Atendimento,neutro
+24,A fatura chegou em dobro esse mês. Péssimo.,Cobrança,negativo
+25,"Bom, o atendente foi grosso e desligou na minha cara!!!",Atendimento,negativo
+26,Sou cliente há 3 anos e o atendente foi muito educado e resolveu na hora.,Atendimento,positivo
+27,"Bom, abri três protocolos e ninguém resolveu. Vou cancelar!",Atendimento,negativo
+28,"Mais uma vez: veio uma taxa que eu nunca autorizei na fatura, e além disso o técnico não apareceu no dia agendado. Estou muito insatisfeito.",Cobrança,negativo
+29,"Sinceramente, a conexão é ok, nada demais?",Conexão/Velocidade,neutro
+30,"Sinceramente, consegui um desconto fácil pelo app.",Cobrança,positivo
+31,"Pessoal, não consigo fazer chamada de vídeo, trava muito!!!",Conexão/Velocidade,negativo
+32,"Olha, me explicaram tudo com paciência. Recomendo!",Atendimento,positivo
+33,"Sinceramente, fiquei uma hora esperando no telefone, e além disso cobraram um valor diferente do combinado. Péssimo.",Atendimento,negativo
+34,"Bom, o técnico chegou no horário e foi caprichoso.",Instalação/Técnico,positivo
+35,Veio uma taxa que eu nunca autorizei na fatura!!!,Cobrança,negativo
+36,A fatura chegou em dobro esse mês. Estou muito insatisfeito.,Cobrança,negativo
+37,"Ping altíssimo, impossível jogar online.",Conexão/Velocidade,negativo
+38,Mais uma vez: o preço é justo pelo que entregam.,Cobrança,positivo
+39,Sou cliente há 3 anos e fiquei uma hora esperando no telefone. Estou muito insatisfeito.,Atendimento,negativo
+40,"Olha, ping altíssimo, impossível jogar online. Estou muito insatisfeito.",Conexão/Velocidade,negativo
+41,"Bom, o técnico configurou tudo e explicou o roteador. Muito satisfeito.",Instalação/Técnico,positivo
+42,"Olha, o suporte pelo WhatsApp é rápido, e além disso o preço é justo pelo que entregam 👏",Atendimento,positivo
+43,"Sou cliente há 3 anos e preciso mudar o roteador de cômodo, como faço?. Obrigado.",Instalação/Técnico,neutro
+44,"Olha, a instalação demorou duas semanas. Vou cancelar!",Instalação/Técnico,negativo
+45,"Olha, a internet cai toda noite, e além disso a fatura chegou em dobro esse mês. Péssimo.",Conexão/Velocidade,negativo
+46,"Mais uma vez: pedi cancelamento e continuaram cobrando, e além disso fiquei uma hora esperando no telefone!!!",Cobrança,negativo
+47,O preço é justo pelo que entregam. Parabéns!,Cobrança,positivo
+48,"Olha, gostaria de mudar a data de vencimento da fatura.",Cobrança,neutro
+49,"Pessoal, não consigo fazer chamada de vídeo, trava muito, e além disso veio uma taxa que eu nunca autorizei na fatura. Péssimo.",Conexão/Velocidade,negativo
+50,"Sou cliente há 3 anos e o chat só responde com mensagens automáticas, e além disso o técnico não apareceu no dia agendado. Péssimo.",Atendimento,negativo
+51,A velocidade não chega nem na metade do contratado. Decepcionante.,Conexão/Velocidade,negativo
+52,"Bom, a fatura chegou em dobro esse mês. Decepcionante.",Cobrança,negativo
+53,Mais uma vez: gostaria de mudar a data de vencimento da fatura?,Cobrança,neutro
+54,"Olha, não consigo fazer chamada de vídeo, trava muito.",Conexão/Velocidade,negativo
+55,"Bom, o atendente foi muito educado e resolveu na hora.",Atendimento,positivo
+56,Gostaria de mudar a data de vencimento da fatura?,Cobrança,neutro
+57,"Sou cliente há 3 anos e ping altíssimo, impossível jogar online. Estou muito insatisfeito.",Conexão/Velocidade,negativo
+58,"Sou cliente há 3 anos e o técnico não apareceu no dia agendado, e além disso cobraram um valor diferente do combinado.",Instalação/Técnico,negativo
+59,"Olha, remarcaram a instalação três vezes, e além disso o chat só responde com mensagens automáticas. Péssimo.",Instalação/Técnico,negativo
+60,"Pessoal, qual o horário de funcionamento da central?.",Atendimento,neutro
+61,"Pessoal, o suporte pelo WhatsApp é rápido, e além disso a conexão é estável mesmo no horário de pico. Nota 10.",Atendimento,positivo
+62,O técnico deixou fios soltos pela casa. Vou cancelar!,Instalação/Técnico,negativo
+63,"Olha, atendimento normal, dentro do esperado.",Atendimento,neutro
+64,"Olha, o técnico deixou fios soltos pela casa!!!",Instalação/Técnico,negativo
+65,O técnico deixou fios soltos pela casa. Estou muito insatisfeito.,Instalação/Técnico,negativo
+66,"Sinceramente, a instalação foi rápida e organizada.",Instalação/Técnico,positivo
+67,"Olha, o atendente foi grosso e desligou na minha cara. Decepcionante.",Atendimento,negativo
+68,"Olha, o técnico configurou tudo e explicou o roteador. Muito satisfeito.",Instalação/Técnico,positivo
+69,Mais uma vez: o chat só responde com mensagens automáticas. Decepcionante.,Atendimento,negativo
+70,"Sinceramente, preciso mudar o roteador de cômodo, como faço?.",Instalação/Técnico,neutro
+71,"Bom, não consigo fazer chamada de vídeo, trava muito. Decepcionante.",Conexão/Velocidade,negativo
+72,"Sinceramente, o técnico chegou no horário e foi caprichoso, e além disso a velocidade entregue é exatamente a contratada 👏",Instalação/Técnico,positivo
+73,"Sou cliente há 3 anos e a instalação foi rápida e organizada, e além disso nunca mais tive queda de sinal. Nota 10.",Instalação/Técnico,positivo
+74,"Bom, não consigo fazer chamada de vídeo, trava muito. Vou cancelar!",Conexão/Velocidade,negativo
+75,"Sou cliente há 3 anos e remarcaram a instalação três vezes, e além disso cobraram um valor diferente do combinado. Vou cancelar!",Instalação/Técnico,negativo
+76,"Bom, a instalação demorou duas semanas. Péssimo.",Instalação/Técnico,negativo
+77,"Olha, fiquei uma hora esperando no telefone!!!",Atendimento,negativo
+78,"Bom, gostaria de mudar a data de vencimento da fatura.",Cobrança,neutro
+79,"Sinceramente, consegui um desconto fácil pelo app, e além disso instalaram no dia seguinte à contratação.",Cobrança,positivo
+80,Mais uma vez: o preço é justo pelo que entregam 👏,Cobrança,positivo
+81,"Sou cliente há 3 anos e instalaram no dia seguinte à contratação, e além disso fui atendido em menos de cinco minutos 👏",Instalação/Técnico,positivo
+82,Sou cliente há 3 anos e a instalação foi rápida e organizada. Parabéns!,Instalação/Técnico,positivo
+83,O wi-fi fica oscilando o tempo todo. Vou cancelar!,Conexão/Velocidade,negativo
+84,"Olha, gostaria de mudar a data de vencimento da fatura?",Cobrança,neutro
+85,"Olha, a fatura é clara e sem surpresas. Nota 10.",Cobrança,positivo
+86,"Olha, a instalação demorou duas semanas.",Instalação/Técnico,negativo
+87,A fatura é clara e sem surpresas. Muito satisfeito.,Cobrança,positivo
+88,"Pedi cancelamento e continuaram cobrando, e além disso o chat só responde com mensagens automáticas. Vou cancelar!",Cobrança,negativo
+89,Sou cliente há 3 anos e remarcaram a instalação três vezes.,Instalação/Técnico,negativo
+90,Cobraram um valor diferente do combinado. Péssimo.,Cobrança,negativo
+91,"Sinceramente, onde vejo a segunda via do boleto?. Obrigado.",Cobrança,neutro
+92,Mais uma vez: veio uma taxa que eu nunca autorizei na fatura.,Cobrança,negativo
+93,Sou cliente há 3 anos e consegui um desconto fácil pelo app. Nota 10.,Cobrança,positivo
+94,Sou cliente há 3 anos e remarcaram a instalação três vezes. Decepcionante.,Instalação/Técnico,negativo
+95,"Pessoal, a internet cai toda noite!!!",Conexão/Velocidade,negativo
+96,"Sou cliente há 3 anos e a fatura chegou em dobro esse mês, e além disso remarcaram a instalação três vezes.",Cobrança,negativo
+97,Fui atendido em menos de cinco minutos. Parabéns!,Atendimento,positivo
+98,"Bom, a fibra é muito rápida, download voando. Parabéns!",Conexão/Velocidade,positivo
+99,Sou cliente há 3 anos e fiquei uma hora esperando no telefone. Estou muito insatisfeito.,Atendimento,negativo
+100,Mais uma vez: a fatura é clara e sem surpresas. Recomendo!,Cobrança,positivo
+101,"Olha, a instalação demorou duas semanas. Estou muito insatisfeito.",Instalação/Técnico,negativo
+102,Mais uma vez: veio uma taxa que eu nunca autorizei na fatura. Decepcionante.,Cobrança,negativo
+103,"Sinceramente, a velocidade não chega nem na metade do contratado. Péssimo.",Conexão/Velocidade,negativo
+104,"Mais uma vez: a conexão é ok, nada demais. Obrigado.",Conexão/Velocidade,neutro
+105,"Pessoal, a velocidade entregue é exatamente a contratada.",Conexão/Velocidade,positivo
+106,"Sinceramente, o técnico não apareceu no dia agendado. Vou cancelar!",Instalação/Técnico,negativo
+107,Mais uma vez: nunca mais tive queda de sinal. Nota 10.,Conexão/Velocidade,positivo
+108,"Sou cliente há 3 anos e veio uma taxa que eu nunca autorizei na fatura, e além disso o wi-fi fica oscilando o tempo todo. Péssimo.",Cobrança,negativo
+109,"Pessoal, o suporte pelo WhatsApp é rápido.",Atendimento,positivo
+110,"Pessoal, o técnico chegou no horário e foi caprichoso. Parabéns!",Instalação/Técnico,positivo
+111,Sou cliente há 3 anos e o débito automático funciona sem problemas. Muito satisfeito.,Cobrança,positivo
+112,Sou cliente há 3 anos e pedi cancelamento e continuaram cobrando. Decepcionante.,Cobrança,negativo
+113,"Sou cliente há 3 anos e não consigo fazer chamada de vídeo, trava muito. Decepcionante.",Conexão/Velocidade,negativo
+114,"Pessoal, cobraram um valor diferente do combinado.",Cobrança,negativo
+115,"Sinceramente, o débito automático funciona sem problemas, e além disso me explicaram tudo com paciência. Muito satisfeito.",Cobrança,positivo
+116,"Bom, fiquei uma hora esperando no telefone. Péssimo.",Atendimento,negativo
+117,"Olha, fiquei uma hora esperando no telefone. Decepcionante.",Atendimento,negativo
+118,Mais uma vez: gostaria de mudar a data de vencimento da fatura.,Cobrança,neutro
+119,"Olha, me explicaram tudo com paciência, e além disso a velocidade entregue é exatamente a contratada. Nota 10.",Atendimento,positivo
+120,"Bom, a velocidade entregue é exatamente a contratada. Nota 10.",Conexão/Velocidade,positivo
+121,"Sinceramente, a velocidade entregue é exatamente a contratada, e além disso o suporte pelo WhatsApp é rápido. Recomendo!",Conexão/Velocidade,positivo
+122,"Bom, remarcaram a instalação três vezes, e além disso o atendente foi grosso e desligou na minha cara!!!",Instalação/Técnico,negativo
+123,"Sinceramente, abri três protocolos e ninguém resolveu!!!",Atendimento,negativo
+124,"Mais uma vez: o wi-fi fica oscilando o tempo todo, e além disso o chat só responde com mensagens automáticas. Estou muito insatisfeito.",Conexão/Velocidade,negativo
+125,Sou cliente há 3 anos e gostaria de mudar a data de vencimento da fatura.,Cobrança,neutro
+126,"Bom, a internet cai toda noite.",Conexão/Velocidade,negativo
+127,"Sinceramente, o suporte pelo WhatsApp é rápido, e além disso nunca mais tive queda de sinal.",Atendimento,positivo
+128,Mais uma vez: veio uma taxa que eu nunca autorizei na fatura!!!,Cobrança,negativo
+129,"Pessoal, remarcaram a instalação três vezes. Estou muito insatisfeito.",Instalação/Técnico,negativo
+130,Sou cliente há 3 anos e veio uma taxa que eu nunca autorizei na fatura. Péssimo.,Cobrança,negativo
+131,"Olha, o técnico deixou fios soltos pela casa!!!",Instalação/Técnico,negativo
+132,"Olha, o técnico não apareceu no dia agendado. Estou muito insatisfeito.",Instalação/Técnico,negativo
+133,"Sinceramente, fiquei uma hora esperando no telefone. Estou muito insatisfeito.",Atendimento,negativo
+134,"Pessoal, remarcaram a instalação três vezes!!!",Instalação/Técnico,negativo
+135,"Mais uma vez: o débito automático funciona sem problemas, e além disso a velocidade entregue é exatamente a contratada.",Cobrança,positivo
+136,"Pessoal, fui atendido em menos de cinco minutos 👏",Atendimento,positivo
+137,"Pessoal, qual o horário de funcionamento da central??",Atendimento,neutro
+138,"Bom, pedi cancelamento e continuaram cobrando. Decepcionante.",Cobrança,negativo
+139,"Remarcaram a instalação três vezes, e além disso o chat só responde com mensagens automáticas.",Instalação/Técnico,negativo
+140,Sou cliente há 3 anos e o atendente foi muito educado e resolveu na hora. Nota 10.,Atendimento,positivo
+141,"Pessoal, o chat só responde com mensagens automáticas, e além disso ping altíssimo, impossível jogar online. Péssimo.",Atendimento,negativo
+142,"Sinceramente, qual o horário de funcionamento da central?. Obrigado.",Atendimento,neutro
+143,"Pessoal, a velocidade não chega nem na metade do contratado, e além disso o técnico não apareceu no dia agendado. Péssimo.",Conexão/Velocidade,negativo
+144,"O técnico configurou tudo e explicou o roteador, e além disso fui atendido em menos de cinco minutos.",Instalação/Técnico,positivo
+145,"Pessoal, me explicaram tudo com paciência, e além disso nunca mais tive queda de sinal.",Atendimento,positivo
+146,"Sinceramente, o wi-fi fica oscilando o tempo todo. Estou muito insatisfeito.",Conexão/Velocidade,negativo
+147,"Bom, o técnico deixou fios soltos pela casa!!!",Instalação/Técnico,negativo
+148,"Olha, veio uma taxa que eu nunca autorizei na fatura. Decepcionante.",Cobrança,negativo
+149,"Pessoal, o técnico não apareceu no dia agendado. Estou muito insatisfeito.",Instalação/Técnico,negativo
+150,"Olha, a conexão é estável mesmo no horário de pico, e além disso a fatura é clara e sem surpresas.",Conexão/Velocidade,positivo
+151,A conexão é estável mesmo no horário de pico. Parabéns!,Conexão/Velocidade,positivo
+152,"Sinceramente, ping altíssimo, impossível jogar online.",Conexão/Velocidade,negativo
+153,Onde vejo a segunda via do boleto?. Obrigado.,Cobrança,neutro
+154,Sou cliente há 3 anos e qual o horário de funcionamento da central?.,Atendimento,neutro
+155,"Pessoal, o técnico deixou fios soltos pela casa. Péssimo.",Instalação/Técnico,negativo
+156,"Olha, o técnico deixou fios soltos pela casa. Vou cancelar!",Instalação/Técnico,negativo
+157,"Sinceramente, qual o horário de funcionamento da central??",Atendimento,neutro
+158,"Sinceramente, o suporte pelo WhatsApp é rápido.",Atendimento,positivo
+159,"Fiquei uma hora esperando no telefone, e além disso veio uma taxa que eu nunca autorizei na fatura!!!",Atendimento,negativo
+160,"A fatura chegou em dobro esse mês, e além disso a velocidade não chega nem na metade do contratado. Decepcionante.",Cobrança,negativo
+161,Sou cliente há 3 anos e a instalação foi rápida e organizada. Muito satisfeito.,Instalação/Técnico,positivo
+162,"Pessoal, abri três protocolos e ninguém resolveu!!!",Atendimento,negativo
+163,"Olha, a velocidade não chega nem na metade do contratado, e além disso o atendente foi grosso e desligou na minha cara. Péssimo.",Conexão/Velocidade,negativo
+164,Sou cliente há 3 anos e fiquei uma hora esperando no telefone!!!,Atendimento,negativo
+165,"Pessoal, o preço é justo pelo que entregam, e além disso o suporte pelo WhatsApp é rápido. Muito satisfeito.",Cobrança,positivo
+166,"Bom, instalaram no dia seguinte à contratação, e além disso o atendente foi muito educado e resolveu na hora. Recomendo!",Instalação/Técnico,positivo
+167,"Mais uma vez: atendimento normal, dentro do esperado.",Atendimento,neutro
+168,Sou cliente há 3 anos e o chat só responde com mensagens automáticas!!!,Atendimento,negativo
+169,"Bom, remarcaram a instalação três vezes, e além disso o chat só responde com mensagens automáticas. Vou cancelar!",Instalação/Técnico,negativo
+170,A velocidade entregue é exatamente a contratada. Muito satisfeito.,Conexão/Velocidade,positivo
+171,"Bom, pedi cancelamento e continuaram cobrando, e além disso o chat só responde com mensagens automáticas!!!",Cobrança,negativo
+172,"Pessoal, a fibra é muito rápida, download voando, e além disso a fatura é clara e sem surpresas. Muito satisfeito.",Conexão/Velocidade,positivo
+173,Fiquei uma hora esperando no telefone.,Atendimento,negativo
+174,Sou cliente há 3 anos e a instalação demorou duas semanas. Decepcionante.,Instalação/Técnico,negativo
+175,"Olha, a velocidade não chega nem na metade do contratado. Péssimo.",Conexão/Velocidade,negativo
+176,"Olha, cobraram um valor diferente do combinado. Estou muito insatisfeito.",Cobrança,negativo
+177,"Olha, abri três protocolos e ninguém resolveu. Decepcionante.",Atendimento,negativo
+178,Remarcaram a instalação três vezes. Péssimo.,Instalação/Técnico,negativo
+179,"Sinceramente, pedi cancelamento e continuaram cobrando!!!",Cobrança,negativo
+180,Sou cliente há 3 anos e vou me mudar e quero transferir a instalação. Obrigado.,Instalação/Técnico,neutro
+181,"Pessoal, onde vejo a segunda via do boleto??",Cobrança,neutro
+182,"Pessoal, veio uma taxa que eu nunca autorizei na fatura. Péssimo.",Cobrança,negativo
+183,"Pessoal, a velocidade não chega nem na metade do contratado!!!",Conexão/Velocidade,negativo
+184,"O suporte pelo WhatsApp é rápido, e além disso o técnico configurou tudo e explicou o roteador 👏",Atendimento,positivo
+185,O técnico não apareceu no dia agendado. Péssimo.,Instalação/Técnico,negativo
+186,"Sinceramente, onde vejo a segunda via do boleto?. Obrigado.",Cobrança,neutro
+187,"Bom, o preço é justo pelo que entregam. Nota 10.",Cobrança,positivo
+188,"A instalação foi rápida e organizada, e além disso fui atendido em menos de cinco minutos. Recomendo!",Instalação/Técnico,positivo
+189,"Olha, a velocidade entregue é exatamente a contratada, e além disso consegui um desconto fácil pelo app.",Conexão/Velocidade,positivo
+190,Sou cliente há 3 anos e o preço é justo pelo que entregam. Muito satisfeito.,Cobrança,positivo
+191,Pedi cancelamento e continuaram cobrando. Decepcionante.,Cobrança,negativo
+192,"Bom, a conexão é estável mesmo no horário de pico. Recomendo!",Conexão/Velocidade,positivo
+193,"Sou cliente há 3 anos e não consigo fazer chamada de vídeo, trava muito. Decepcionante.",Conexão/Velocidade,negativo
+194,"Pessoal, o técnico deixou fios soltos pela casa. Estou muito insatisfeito.",Instalação/Técnico,negativo
+195,Sou cliente há 3 anos e gostaria de mudar a data de vencimento da fatura.,Cobrança,neutro
+196,"Pessoal, vou me mudar e quero transferir a instalação?",Instalação/Técnico,neutro
+197,"Sinceramente, fiquei uma hora esperando no telefone!!!",Atendimento,negativo
+198,"Mais uma vez: a instalação demorou duas semanas, e além disso ping altíssimo, impossível jogar online. Péssimo.",Instalação/Técnico,negativo
+199,"Atendimento normal, dentro do esperado. Obrigado.",Atendimento,neutro
+200,"Pessoal, remarcaram a instalação três vezes. Estou muito insatisfeito.",Instalação/Técnico,negativo
+201,Sou cliente há 3 anos e pedi cancelamento e continuaram cobrando. Decepcionante.,Cobrança,negativo
+202,"Bom, a conexão é ok, nada demais. Obrigado.",Conexão/Velocidade,neutro
+203,"Sinceramente, o técnico chegou no horário e foi caprichoso, e além disso a conexão é estável mesmo no horário de pico. Muito satisfeito.",Instalação/Técnico,positivo
+204,Mais uma vez: cobraram um valor diferente do combinado. Vou cancelar!,Cobrança,negativo
+205,"Bom, pedi cancelamento e continuaram cobrando, e além disso abri três protocolos e ninguém resolveu.",Cobrança,negativo
+206,"Pessoal, fui atendido em menos de cinco minutos. Recomendo!",Atendimento,positivo
+207,"Pessoal, a fatura é clara e sem surpresas. Recomendo!",Cobrança,positivo
+208,"Sou cliente há 3 anos e pedi cancelamento e continuaram cobrando, e além disso abri três protocolos e ninguém resolveu!!!",Cobrança,negativo
+209,"Bom, a instalação foi rápida e organizada, e além disso fui atendido em menos de cinco minutos.",Instalação/Técnico,positivo
+210,"Pessoal, o wi-fi fica oscilando o tempo todo. Vou cancelar!",Conexão/Velocidade,negativo
+211,"Pessoal, o chat só responde com mensagens automáticas. Estou muito insatisfeito.",Atendimento,negativo
+212,Sou cliente há 3 anos e o débito automático funciona sem problemas. Recomendo!,Cobrança,positivo
+213,"Olha, o técnico chegou no horário e foi caprichoso. Recomendo!",Instalação/Técnico,positivo
+214,"Pessoal, o wi-fi fica oscilando o tempo todo, e além disso o técnico deixou fios soltos pela casa. Estou muito insatisfeito.",Conexão/Velocidade,negativo
+215,Mais uma vez: o suporte pelo WhatsApp é rápido. Parabéns!,Atendimento,positivo
+216,"Olha, onde vejo a segunda via do boleto?. Obrigado.",Cobrança,neutro
+217,"Sou cliente há 3 anos e o atendente foi muito educado e resolveu na hora, e além disso a velocidade entregue é exatamente a contratada.",Atendimento,positivo
+218,Consegui um desconto fácil pelo app. Muito satisfeito.,Cobrança,positivo
+219,"Sinceramente, o suporte pelo WhatsApp é rápido, e além disso nunca mais tive queda de sinal. Nota 10.",Atendimento,positivo
+220,"Pessoal, vou me mudar e quero transferir a instalação. Obrigado.",Instalação/Técnico,neutro
+221,"Sinceramente, queria saber se existe plano com mais velocidade. Obrigado.",Conexão/Velocidade,neutro
+222,Sou cliente há 3 anos e remarcaram a instalação três vezes. Vou cancelar!,Instalação/Técnico,negativo
+223,Mais uma vez: a conexão é estável mesmo no horário de pico. Parabéns!,Conexão/Velocidade,positivo
+224,"Pessoal, o técnico chegou no horário e foi caprichoso. Muito satisfeito.",Instalação/Técnico,positivo
+225,"Pessoal, a fibra é muito rápida, download voando. Parabéns!",Conexão/Velocidade,positivo
+226,"Pessoal, preciso mudar o roteador de cômodo, como faço?. Obrigado.",Instalação/Técnico,neutro
+227,"Bom, o wi-fi fica oscilando o tempo todo. Vou cancelar!",Conexão/Velocidade,negativo
+228,Sou cliente há 3 anos e a instalação foi rápida e organizada 👏,Instalação/Técnico,positivo
+229,"Pessoal, não consigo fazer chamada de vídeo, trava muito!!!",Conexão/Velocidade,negativo
+230,"Sinceramente, vou me mudar e quero transferir a instalação.",Instalação/Técnico,neutro
+231,Sou cliente há 3 anos e o chat só responde com mensagens automáticas. Péssimo.,Atendimento,negativo
+232,"Bom, queria saber se existe plano com mais velocidade. Obrigado.",Conexão/Velocidade,neutro
+233,"Bom, onde vejo a segunda via do boleto??",Cobrança,neutro
+234,"Sou cliente há 3 anos e a fatura é clara e sem surpresas, e além disso a conexão é estável mesmo no horário de pico. Muito satisfeito.",Cobrança,positivo
+235,"Pessoal, a conexão é ok, nada demais. Obrigado.",Conexão/Velocidade,neutro
+236,A internet cai toda noite!!!,Conexão/Velocidade,negativo
+237,Mais uma vez: fui atendido em menos de cinco minutos. Recomendo!,Atendimento,positivo
+238,"Sinceramente, gostaria de mudar a data de vencimento da fatura.",Cobrança,neutro
+239,"Olha, vou me mudar e quero transferir a instalação. Obrigado.",Instalação/Técnico,neutro
+240,"Olha, o técnico não apareceu no dia agendado, e além disso o chat só responde com mensagens automáticas!!!",Instalação/Técnico,negativo
+241,"Pessoal, a velocidade não chega nem na metade do contratado. Péssimo.",Conexão/Velocidade,negativo
+242,"Pessoal, a conexão é estável mesmo no horário de pico. Parabéns!",Conexão/Velocidade,positivo
+243,Mais uma vez: instalaram no dia seguinte à contratação 👏,Instalação/Técnico,positivo
+244,Sou cliente há 3 anos e o wi-fi fica oscilando o tempo todo.,Conexão/Velocidade,negativo
+245,"Sou cliente há 3 anos e a fibra é muito rápida, download voando. Recomendo!",Conexão/Velocidade,positivo
+246,"Sinceramente, gostaria de mudar a data de vencimento da fatura. Obrigado.",Cobrança,neutro
+247,"Pessoal, o chat só responde com mensagens automáticas. Péssimo.",Atendimento,negativo
+248,"O técnico não apareceu no dia agendado, e além disso o atendente foi grosso e desligou na minha cara. Péssimo.",Instalação/Técnico,negativo
+249,"Pessoal, a fibra é muito rápida, download voando. Nota 10.",Conexão/Velocidade,positivo
+250,Mais uma vez: o atendente foi grosso e desligou na minha cara!!!,Atendimento,negativo
+251,"Mais uma vez: o técnico configurou tudo e explicou o roteador, e além disso a fatura é clara e sem surpresas.",Instalação/Técnico,positivo
+252,Sou cliente há 3 anos e a fatura chegou em dobro esse mês!!!,Cobrança,negativo
+253,"Pessoal, consegui um desconto fácil pelo app. Parabéns!",Cobrança,positivo
+254,"Veio uma taxa que eu nunca autorizei na fatura, e além disso o wi-fi fica oscilando o tempo todo!!!",Cobrança,negativo
+255,Sou cliente há 3 anos e nunca mais tive queda de sinal. Nota 10.,Conexão/Velocidade,positivo
+256,A conexão é estável mesmo no horário de pico. Nota 10.,Conexão/Velocidade,positivo
+257,"Sinceramente, a internet cai toda noite, e além disso remarcaram a instalação três vezes!!!",Conexão/Velocidade,negativo
+258,Mais uma vez: queria saber se existe plano com mais velocidade. Obrigado.,Conexão/Velocidade,neutro
+259,A instalação foi rápida e organizada. Recomendo!,Instalação/Técnico,positivo
+260,"Olha, o preço é justo pelo que entregam. Parabéns!",Cobrança,positivo
+261,"Bom, a fatura é clara e sem surpresas. Recomendo!",Cobrança,positivo
+262,Mais uma vez: cobraram um valor diferente do combinado!!!,Cobrança,negativo
+263,"Sinceramente, qual o horário de funcionamento da central??",Atendimento,neutro
+264,"Olha, cobraram um valor diferente do combinado, e além disso fiquei uma hora esperando no telefone. Vou cancelar!",Cobrança,negativo
+265,"Sou cliente há 3 anos e o técnico não apareceu no dia agendado, e além disso o atendente foi grosso e desligou na minha cara!!!",Instalação/Técnico,negativo
+266,"Sou cliente há 3 anos e instalaram no dia seguinte à contratação, e além disso o débito automático funciona sem problemas. Recomendo!",Instalação/Técnico,positivo
+267,"Sinceramente, a conexão é estável mesmo no horário de pico 👏",Conexão/Velocidade,positivo
+268,"Mais uma vez: preciso mudar o roteador de cômodo, como faço?. Obrigado.",Instalação/Técnico,neutro
+269,Mais uma vez: queria saber se existe plano com mais velocidade. Obrigado.,Conexão/Velocidade,neutro
+270,"Bom, ping altíssimo, impossível jogar online. Decepcionante.",Conexão/Velocidade,negativo
+271,"Pessoal, o chat só responde com mensagens automáticas, e além disso pedi cancelamento e continuaram cobrando. Estou muito insatisfeito.",Atendimento,negativo
+272,"Mais uma vez: o chat só responde com mensagens automáticas, e além disso remarcaram a instalação três vezes. Decepcionante.",Atendimento,negativo
+273,"Sinceramente, abri três protocolos e ninguém resolveu, e além disso remarcaram a instalação três vezes. Decepcionante.",Atendimento,negativo
+274,"Bom, pedi cancelamento e continuaram cobrando, e além disso a velocidade não chega nem na metade do contratado.",Cobrança,negativo
+275,Mais uma vez: cobraram um valor diferente do combinado.,Cobrança,negativo
+276,Abri três protocolos e ninguém resolveu. Decepcionante.,Atendimento,negativo
+277,"Sinceramente, o atendente foi grosso e desligou na minha cara, e além disso remarcaram a instalação três vezes. Péssimo.",Atendimento,negativo
+278,Onde vejo a segunda via do boleto?.,Cobrança,neutro
+279,"Sinceramente, gostaria de mudar a data de vencimento da fatura.",Cobrança,neutro
+280,"Mais uma vez: ping altíssimo, impossível jogar online!!!",Conexão/Velocidade,negativo
+281,O débito automático funciona sem problemas. Muito satisfeito.,Cobrança,positivo
+282,"Pessoal, qual o horário de funcionamento da central?. Obrigado.",Atendimento,neutro
+283,"Sinceramente, veio uma taxa que eu nunca autorizei na fatura. Estou muito insatisfeito.",Cobrança,negativo
+284,Qual o horário de funcionamento da central?.,Atendimento,neutro
+285,Fui atendido em menos de cinco minutos.,Atendimento,positivo
+286,Sou cliente há 3 anos e a internet cai toda noite. Péssimo.,Conexão/Velocidade,negativo
+287,O técnico não apareceu no dia agendado. Péssimo.,Instalação/Técnico,negativo
+288,"Pessoal, instalaram no dia seguinte à contratação. Recomendo!",Instalação/Técnico,positivo
+289,"Sinceramente, abri três protocolos e ninguém resolveu. Estou muito insatisfeito.",Atendimento,negativo
+290,Sou cliente há 3 anos e a internet cai toda noite. Péssimo.,Conexão/Velocidade,negativo
+291,"Sinceramente, a fatura chegou em dobro esse mês!!!",Cobrança,negativo
+292,Mais uma vez: o débito automático funciona sem problemas. Nota 10.,Cobrança,positivo
+293,"Pessoal, fiquei uma hora esperando no telefone.",Atendimento,negativo
+294,"Bom, ping altíssimo, impossível jogar online!!!",Conexão/Velocidade,negativo
+295,"Olha, a velocidade não chega nem na metade do contratado. Estou muito insatisfeito.",Conexão/Velocidade,negativo
+296,"Mais uma vez: pedi cancelamento e continuaram cobrando, e além disso o chat só responde com mensagens automáticas. Vou cancelar!",Cobrança,negativo
+297,"Mais uma vez: o técnico não apareceu no dia agendado, e além disso a velocidade não chega nem na metade do contratado.",Instalação/Técnico,negativo
+298,"Atendimento normal, dentro do esperado?",Atendimento,neutro
+299,"Sinceramente, o wi-fi fica oscilando o tempo todo. Decepcionante.",Conexão/Velocidade,negativo
+300,"Pessoal, a instalação foi rápida e organizada.",Instalação/Técnico,positivo
+301,"Bom, veio uma taxa que eu nunca autorizei na fatura!!!",Cobrança,negativo
+302,"Sinceramente, pedi cancelamento e continuaram cobrando. Vou cancelar!",Cobrança,negativo
+303,"Olha, atendimento normal, dentro do esperado.",Atendimento,neutro
+304,Mais uma vez: abri três protocolos e ninguém resolveu. Decepcionante.,Atendimento,negativo
+305,"Bom, o suporte pelo WhatsApp é rápido. Recomendo!",Atendimento,positivo
+306,A instalação demorou duas semanas. Estou muito insatisfeito.,Instalação/Técnico,negativo
+307,"Olha, o atendente foi grosso e desligou na minha cara. Vou cancelar!",Atendimento,negativo
+308,"Sinceramente, o atendente foi muito educado e resolveu na hora. Muito satisfeito.",Atendimento,positivo
+309,"Pessoal, o técnico chegou no horário e foi caprichoso. Muito satisfeito.",Instalação/Técnico,positivo
+310,"Bom, a instalação demorou duas semanas. Péssimo.",Instalação/Técnico,negativo
+311,Sou cliente há 3 anos e a instalação foi rápida e organizada. Parabéns!,Instalação/Técnico,positivo
+312,"Bom, a conexão é ok, nada demais. Obrigado.",Conexão/Velocidade,neutro
+313,"Bom, a instalação foi rápida e organizada. Recomendo!",Instalação/Técnico,positivo
+314,"Olha, preciso mudar o roteador de cômodo, como faço?.",Instalação/Técnico,neutro
+315,A velocidade entregue é exatamente a contratada. Muito satisfeito.,Conexão/Velocidade,positivo
+316,"Olha, o técnico deixou fios soltos pela casa, e além disso abri três protocolos e ninguém resolveu.",Instalação/Técnico,negativo
+317,"Olha, vou me mudar e quero transferir a instalação.",Instalação/Técnico,neutro
+318,Mais uma vez: qual o horário de funcionamento da central?. Obrigado.,Atendimento,neutro
+319,Vou me mudar e quero transferir a instalação?,Instalação/Técnico,neutro
+320,"A fibra é muito rápida, download voando.",Conexão/Velocidade,positivo
