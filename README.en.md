@@ -7,7 +7,7 @@ Automatically classifies customer reviews of an internet provider by **topic** (
 ![Summary](outputs/resumo_offline.png)
 
 ## 🖥️ Interactive demo
-**[Open the demo →](https://ailtoncastro22.github.io/demos/classificador.html)** (Portuguese reviews): type a review and see its topic, sentiment and the words that weighed most; the model runs in JavaScript with the same predictions as the Python version (checked on all 320 reviews).
+**[Open the demo →](https://ailtoncastro22.github.io/demos/classificador.html?lang=en)** (English interface; the reviews and the model are in Portuguese): type a review and see its topic, sentiment and the words that weighed most; the model runs in JavaScript with the same predictions as the Python version (checked on all 320 reviews).
 
 To build it locally: `python src/demo_web.py` creates [`outputs/demo.html`](outputs/demo.html), a self-contained HTML file that opens straight in the browser.
 
@@ -54,4 +54,4 @@ python src/classificar.py --modo claude
 ## 🛠️ Technologies
 Python · Claude API (Anthropic SDK, structured outputs) · Pydantic · scikit-learn · pandas · Matplotlib
 
-> The reviews, charts and code are in Portuguese, the language of the original audience; this page summarizes the project in English.
+> The code and the static charts and maps are in Portuguese, the language of the original audience; the interactive demo can be switched to English, and this page summarizes the project in English.
