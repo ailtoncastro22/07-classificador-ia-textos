@@ -9,7 +9,7 @@ Classifica automaticamente avaliações de clientes de uma operadora de internet
 
 Para gerar localmente: `python src/demo_web.py` cria [`outputs/demo.html`](outputs/demo.html), um HTML autocontido que abre direto no navegador.
 
-## 🎯 Problema
+## 🎯 Desafio
 Centenas de avaliações chegam por semana em texto livre. Ler e etiquetar uma a uma não escala. O objetivo é responder em minutos: **do que os clientes mais reclamam?**
 
 ## 🧠 Dois métodos, mesma avaliação
