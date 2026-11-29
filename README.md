@@ -4,6 +4,11 @@ Classifica automaticamente avaliações de clientes de uma operadora de internet
 
 ![Resumo](outputs/resumo_offline.png)
 
+## 🖥️ Demo interativa
+**[Abrir a demo →](https://ailtoncastro22.github.io/demos/classificador.html)**: digite uma avaliação e veja assunto, sentimento e as palavras que pesaram; o modelo roda em JavaScript, com as mesmas previsões do Python (checado nas 320 avaliações).
+
+Para gerar localmente: `python src/demo_web.py` cria [`outputs/demo.html`](outputs/demo.html), um HTML autocontido que abre direto no navegador.
+
 ## 🎯 Problema
 Centenas de avaliações chegam por semana em texto livre. Ler e etiquetar uma a uma não escala. O objetivo é responder em minutos: **do que os clientes mais reclamam?**
 
