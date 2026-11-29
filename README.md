@@ -1,5 +1,7 @@
 # 🤖 Classificador de Avaliações de Clientes com IA
 
+🇧🇷 Português · [🇺🇸 English](README.en.md)
+
 Classifica automaticamente avaliações de clientes de uma operadora de internet em **assunto** (Conexão, Cobrança, Atendimento, Instalação) e **sentimento** (negativo, neutro, positivo), gerando um painel para o time de experiência do cliente priorizar ações.
 
 ![Resumo](outputs/resumo_offline.png)
