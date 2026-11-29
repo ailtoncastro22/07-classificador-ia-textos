@@ -18,6 +18,8 @@ from sklearn.metrics import accuracy_score, classification_report
 from sklearn.model_selection import train_test_split
 from sklearn.pipeline import make_pipeline
 
+import estilo
+
 BASE = Path(__file__).resolve().parents[1]
 OUT = BASE / "outputs"
 CATEGORIAS = ["Conexão/Velocidade", "Cobrança", "Atendimento", "Instalação/Técnico"]
@@ -111,19 +113,22 @@ def avaliar(res: pd.DataFrame, modo: str) -> None:
                    classification_report(res.loc[ok, real], res.loc[ok, prev], zero_division=0), "```\n"]
     (OUT / f"avaliacao_{modo}.md").write_text("\n".join(linhas), encoding="utf-8")
 
+    estilo.aplicar()
     fig, axes = plt.subplots(1, 2, figsize=(13, 4.8), gridspec_kw={"width_ratios": [1.6, 1]})
     tab = pd.crosstab(res.categoria_prevista, res.sentimento_previsto).reindex(columns=SENTIMENTOS, fill_value=0)
     tab = tab.loc[tab.sum(axis=1).sort_values().index]
-    tab.plot.barh(stacked=True, ax=axes[0], color=["#dc2626", "#9ca3af", "#16a34a"])
+    tab.plot.barh(stacked=True, ax=axes[0], color=[estilo.VERMELHO, "#C8C4B6", estilo.VERDE], width=0.7)
     axes[0].set(title="Assuntos e sentimento das avaliações", ylabel="", xlabel="nº de avaliações")
     axes[0].legend(frameon=False, loc="lower right")
     neg = (res.sentimento_previsto == "negativo").groupby(res.categoria_prevista).mean().sort_values()
-    axes[1].barh(neg.index, neg.values * 100, color="#dc2626")
+    axes[1].barh(neg.index, neg.values * 100, color=estilo.VERMELHO, height=0.6)
     for y, v in enumerate(neg.values):
-        axes[1].text(v * 100, y, f" {v:.0%}", va="center")
+        axes[1].text(v * 100, y, f" {v:.0%}", va="center", fontsize=9, fontweight="bold", color=estilo.TINTA)
     axes[1].set(title="% de avaliações negativas", xlim=(0, 100))
+    axes[1].xaxis.set_major_formatter(estilo.fmt_pct())
     for ax in axes:
-        ax.spines[["top", "right"]].set_visible(False)
+        ax.grid(axis="x")
+        ax.grid(axis="y", visible=False)
     fig.suptitle(f"Classificação automática de avaliações (modo {modo})", x=0.01, ha="left", fontweight="bold")
     fig.tight_layout()
     fig.savefig(OUT / f"resumo_{modo}.png", dpi=150)
